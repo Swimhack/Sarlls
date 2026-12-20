@@ -1,17 +1,14 @@
-# JLCPCB Order Status - 2026-12-17
+# JLCPCB Order Status
 
-**Order:** W2026050802124660
-**Phase:** Monitoring Complete
+**Date:** 2026-12-20
+**Order:** W2026050802124660 (PCB Y5-10434062A, PCBA SMT026050763002, DHL Express to Katy TX 77493, $205.68)
+**Expected phase:** Delivered (well past the May 18-20 delivery window and the May 25 cutoff)
 
-## Status
-Order was placed 2026-05-07. Expected delivery was May 18-20, 2026.
-Today is December 17, 2026 — over 6 months past the expected delivery date.
+## Today
+- Order monitoring is complete.
+- If the boards haven't arrived, contact JLCPCB support: https://jlcpcb.com/user-center/orders/
 
-## Action Required
-If boards have NOT arrived, contact JLCPCB support with order W2026050802124660.
-
-## If Boards Arrived
-1. Flash `production/firmware/wifi_switch.ino` via Arduino IDE
-2. Connect to AP `Sarlls-Switch-XXXX` (password: `sarlls1234`)
-3. Configure WiFi via captive portal
-4. Demo at http://sarlls-switch.local for Eric
+## When boards are in hand
+1. Flash `production/firmware/wifi_switch.ino` (Arduino IDE, USB data cable).
+2. Connect to AP `Sarlls-Switch-XXXX` (password: sarlls1234) and configure WiFi.
+3. Demo at http://sarlls-switch.local for Eric.
